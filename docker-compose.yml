@@ -1,7 +1,7 @@
 services:
   api:
     build: .
-    image: house-price-app:v1
+    image: house-price-app:v2
     container_name: house-price-api
     ports:
       - "8000:8000"

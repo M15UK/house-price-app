@@ -4,7 +4,7 @@ from pathlib import Path
 
 import joblib
 from sklearn.datasets import fetch_california_housing
-from sklearn.ensemble import RandomForestRegressor
+from sklearn.ensemble import GradientBoostingRegressor
 from sklearn.metrics import mean_absolute_error, r2_score
 from sklearn.model_selection import train_test_split
 
@@ -18,8 +18,8 @@ def main():
         data.data, data.target, test_size=0.2, random_state=42
     )
 
-    model = RandomForestRegressor(
-        n_estimators=100, max_depth=15, min_samples_leaf=2, random_state=42, n_jobs=-1
+    model = GradientBoostingRegressor(
+        n_estimators=300, learning_rate=0.1, max_depth=5, random_state=42
     )
     model.fit(X_train, y_train)
 
