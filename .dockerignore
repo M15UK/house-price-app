@@ -1,0 +1,11 @@
+.git
+.gitignore
+.github
+__pycache__/
+*.pyc
+.venv/
+venv/
+model/
+*.joblib
+.DS_Store
+README.md
